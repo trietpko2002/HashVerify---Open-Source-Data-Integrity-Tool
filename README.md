@@ -87,14 +87,17 @@ Quy trình:
 # Fork repo
 
 # Tạo branch mới
+```bash
 git checkout -b feature/TenTinhNang
-
+```
 # Commit
+```bash
 git commit -m "Thêm tính năng mới"
-
+```
 # Push
+```bash
 git push origin feature/TenTinhNang
-
+```
 Sau đó tạo Pull Request
 
 📜 License
