@@ -100,17 +100,17 @@ git push origin feature/TenTinhNang
 ```
 Sau đó tạo Pull Request
 
-📜 License
+#📜 License
 
-Dự án sử dụng MIT License
+ - Dự án sử dụng MIT License
 
-Tự do sử dụng
-Tự do chỉnh sửa
-Tự do phân phối
+ - Tự do sử dụng
+ - Tự do chỉnh sửa
+ - Tự do phân phối
 
 Xem file LICENSE để biết thêm chi tiết.
 
-👨‍💻 Tác giả
+#👨‍💻 Tác giả
 
 trietpko2002
 
