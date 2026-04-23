@@ -47,11 +47,15 @@ Với giao diện mang phong cách công nghệ (Tech UI), phần mềm cung c�
   pillow
 📥 Cài đặt
 1. Clone dự án
+```bash
 git clone https://github.com/trietpko2002/hashverify.git
 cd hashverify
-2. Cài thư viện
+```
+3. Cài thư viện
+```
 pip install customtkinter requests pillow
-3. (Tuỳ chọn) Tuỳ biến giao diện
+```
+5. (Tuỳ chọn) Tuỳ biến giao diện
 Tải ảnh nền công nghệ bạn thích
 Đổi tên thành:
 tech_bg.jpg
